@@ -260,6 +260,42 @@
    "yt_part2": "G57pUO8p2h8",
    "yt_part3": "H-JHBISC6FY",
    "yt_part4": "tZc_-5upj6E"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "How Apple Slashed Taxes with Ireland\u2019s Double Irish",
+   "pillar": null,
+   "source_title": "Corporation tax in the Republic of Ireland",
+   "factcheck": {
+    "long": {
+     "verdict": "fixed",
+     "fixes": 74,
+     "removed": 55,
+     "method": "source-grounded"
+    },
+    "part1": {
+     "verdict": "ok",
+     "fixes": 0,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part2": {
+     "verdict": "fixed",
+     "fixes": 1,
+     "removed": 1,
+     "method": "source-grounded"
+    },
+    "part3": {
+     "verdict": "fixed",
+     "fixes": 1,
+     "removed": 0,
+     "method": "source-grounded"
+    }
+   },
+   "yt_long": "hoUl3A8doOU",
+   "yt_part1": "Jrq2ob_ZZG0",
+   "yt_part2": "v0bbRgkBTnU",
+   "yt_part3": "yl9zwyhSZ1I"
   }
  ],
  "cash_and_court": [
