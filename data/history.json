@@ -533,6 +533,21 @@
    "yt_part1": "S7-kqju07Xg",
    "yt_part3": "dbGDWpM0orw",
    "yt_part4": "0BCn03V0i0w"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Wells Fargo\u2019s $3\u202fB Settlement: How Fake Accounts Cost a Bank $1.5\u202fB",
+   "pillar": "Lawsuits Explained",
+   "source_title": "Wells Fargo cross-selling scandal",
+   "factcheck": {
+    "short": {
+     "verdict": "fixed",
+     "fixes": 2,
+     "removed": 2,
+     "method": "source-grounded"
+    }
+   },
+   "yt_short": "ftFFRPEaiVU"
   }
  ]
 }
