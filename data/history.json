@@ -599,6 +599,49 @@
     }
    },
    "yt_short": "FV1PKzvmcYU"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "HSBC: The Hidden Money\u2011Laundering Empire",
+   "pillar": null,
+   "source_title": "HSBC",
+   "factcheck": {
+    "long": {
+     "verdict": "fixed",
+     "fixes": 42,
+     "removed": 30,
+     "method": "source-grounded"
+    },
+    "part1": {
+     "verdict": "fixed",
+     "fixes": 1,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part2": {
+     "verdict": "fixed",
+     "fixes": 4,
+     "removed": 2,
+     "method": "source-grounded"
+    },
+    "part3": {
+     "verdict": "fixed",
+     "fixes": 5,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part4": {
+     "verdict": "fixed",
+     "fixes": 1,
+     "removed": 0,
+     "method": "source-grounded"
+    }
+   },
+   "yt_long": "d-hQCBGeLNk",
+   "yt_part1": "RRMSqG1y07Q",
+   "yt_part2": "wFU5DNlihD0",
+   "yt_part3": "7Y3Xqu5scmU",
+   "yt_part4": "5jlSC2sBXGs"
   }
  ]
 }
