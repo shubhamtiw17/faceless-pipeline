@@ -296,6 +296,49 @@
    "yt_part1": "Jrq2ob_ZZG0",
    "yt_part2": "v0bbRgkBTnU",
    "yt_part3": "yl9zwyhSZ1I"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "The Unlimited Airline Pass That Cost Millions",
+   "pillar": null,
+   "source_title": "AAirpass",
+   "factcheck": {
+    "long": {
+     "verdict": "fixed",
+     "fixes": 38,
+     "removed": 2,
+     "method": "source-grounded"
+    },
+    "part1": {
+     "verdict": "ok",
+     "fixes": 0,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part2": {
+     "verdict": "fixed",
+     "fixes": 1,
+     "removed": 1,
+     "method": "source-grounded"
+    },
+    "part3": {
+     "verdict": "ok",
+     "fixes": 0,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part4": {
+     "verdict": "fixed",
+     "fixes": 3,
+     "removed": 0,
+     "method": "source-grounded"
+    }
+   },
+   "yt_long": "yvM5MYnBjSU",
+   "yt_part1": "bQcY21YL83E",
+   "yt_part2": "E_cgzOVSYBg",
+   "yt_part3": "ZyyUwWE8Ea0",
+   "yt_part4": "dpQYZPm-dB4"
   }
  ],
  "cash_and_court": [
