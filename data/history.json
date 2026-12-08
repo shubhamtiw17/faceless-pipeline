@@ -685,6 +685,21 @@
    "yt_part2": "wFU5DNlihD0",
    "yt_part3": "7Y3Xqu5scmU",
    "yt_part4": "5jlSC2sBXGs"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "How Lehman's $639\u202fB Collapse Triggered the Biggest U.S. Bankruptcy",
+   "pillar": "Lawsuits Explained",
+   "source_title": "Lehman Brothers",
+   "factcheck": {
+    "short": {
+     "verdict": "fixed",
+     "fixes": 1,
+     "removed": 0,
+     "method": "source-grounded"
+    }
+   },
+   "yt_short": "_YT0HJVI_iY"
   }
  ]
 }
