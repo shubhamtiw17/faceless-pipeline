@@ -339,6 +339,42 @@
    "yt_part2": "E_cgzOVSYBg",
    "yt_part3": "ZyyUwWE8Ea0",
    "yt_part4": "dpQYZPm-dB4"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "The $65B Madoff Secret No One Saw Coming",
+   "pillar": null,
+   "source_title": "Bernie Madoff",
+   "factcheck": {
+    "long": {
+     "verdict": "fixed",
+     "fixes": 23,
+     "removed": 10,
+     "method": "source-grounded"
+    },
+    "part1": {
+     "verdict": "ok",
+     "fixes": 0,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part2": {
+     "verdict": "fixed",
+     "fixes": 1,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part3": {
+     "verdict": "ok",
+     "fixes": 0,
+     "removed": 0,
+     "method": "source-grounded"
+    }
+   },
+   "yt_long": "fdiBGX8OZ2g",
+   "yt_part1": "J6ZGAOlhABY",
+   "yt_part2": "dHg5_wVB7b8",
+   "yt_part3": "vyqfPGh6BqQ"
   }
  ],
  "cash_and_court": [
