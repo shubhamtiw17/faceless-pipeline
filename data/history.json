@@ -751,6 +751,49 @@
     }
    },
    "yt_short": "RA1W3v0nfNE"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Wirecard's $2\u202fBillion Deception: How Auditors Fell",
+   "pillar": null,
+   "source_title": "Wirecard scandal",
+   "factcheck": {
+    "long": {
+     "verdict": "fixed",
+     "fixes": 30,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part1": {
+     "verdict": "ok",
+     "fixes": 0,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part2": {
+     "verdict": "fixed",
+     "fixes": 1,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part3": {
+     "verdict": "reject",
+     "fixes": 3,
+     "removed": 3,
+     "method": "source-grounded"
+    },
+    "part4": {
+     "verdict": "fixed",
+     "fixes": 4,
+     "removed": 2,
+     "method": "source-grounded"
+    }
+   },
+   "yt_long": "l-9U3jaW-6o",
+   "yt_part1": "JmLK9ovCo1A",
+   "yt_part2": "JYGnZVbQmkY",
+   "yt_part3": "N_mEEl2zzNo",
+   "yt_part4": "g7toD0FVb-g"
   }
  ]
 }
