@@ -375,6 +375,49 @@
    "yt_part1": "J6ZGAOlhABY",
    "yt_part2": "dHg5_wVB7b8",
    "yt_part3": "vyqfPGh6BqQ"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "How the Double Irish Tax Scam Hid $100B",
+   "pillar": null,
+   "source_title": "Double Irish arrangement",
+   "factcheck": {
+    "long": {
+     "verdict": "fixed",
+     "fixes": 28,
+     "removed": 21,
+     "method": "source-grounded"
+    },
+    "part1": {
+     "verdict": "fixed",
+     "fixes": 1,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part2": {
+     "verdict": "ok",
+     "fixes": 0,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part3": {
+     "verdict": "fixed",
+     "fixes": 2,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part4": {
+     "verdict": "fixed",
+     "fixes": 1,
+     "removed": 0,
+     "method": "source-grounded"
+    }
+   },
+   "yt_long": "MylsUyne6Zs",
+   "yt_part1": "SU25_8OoKXE",
+   "yt_part2": "HFNOY9YnXNo",
+   "yt_part3": "igCIDUEUfXI",
+   "yt_part4": "0HGBBJJTwnU"
   }
  ],
  "cash_and_court": [
