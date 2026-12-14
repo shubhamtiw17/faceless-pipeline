@@ -837,6 +837,42 @@
    "yt_part2": "JYGnZVbQmkY",
    "yt_part3": "N_mEEl2zzNo",
    "yt_part4": "g7toD0FVb-g"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "The $9 Fix Ford Refused to Make: The Pinto Trial",
+   "pillar": null,
+   "source_title": "Grimshaw v. Ford Motor Co.",
+   "factcheck": {
+    "long": {
+     "verdict": "fixed",
+     "fixes": 5,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part1": {
+     "verdict": "ok",
+     "fixes": 0,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part2": {
+     "verdict": "fixed",
+     "fixes": 2,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part3": {
+     "verdict": "fixed",
+     "fixes": 2,
+     "removed": 0,
+     "method": "source-grounded"
+    }
+   },
+   "yt_long": "jfopp6WhnFk",
+   "yt_part1": "c5ELUpZZKSg",
+   "yt_part2": "U_ADe7UBohc",
+   "yt_part3": "ehL7uaiZp9A"
   }
  ]
 }
