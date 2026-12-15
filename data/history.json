@@ -418,6 +418,42 @@
    "yt_part2": "HFNOY9YnXNo",
    "yt_part3": "igCIDUEUfXI",
    "yt_part4": "0HGBBJJTwnU"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "How Vulture Funds Took on the U.S. Government",
+   "pillar": null,
+   "source_title": "Elliott Investment Management",
+   "factcheck": {
+    "long": {
+     "verdict": "fixed",
+     "fixes": 10,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part1": {
+     "verdict": "fixed",
+     "fixes": 1,
+     "removed": 1,
+     "method": "source-grounded"
+    },
+    "part2": {
+     "verdict": "ok",
+     "fixes": 0,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part3": {
+     "verdict": "fixed",
+     "fixes": 2,
+     "removed": 0,
+     "method": "source-grounded"
+    }
+   },
+   "yt_long": "rfHQU82kIaU",
+   "yt_part1": "8k6M9GoOhx4",
+   "yt_part2": "WzydWWcvHBM",
+   "yt_part3": "J7vOVUOErs4"
   }
  ],
  "cash_and_court": [
