@@ -909,6 +909,21 @@
    "yt_part1": "c5ELUpZZKSg",
    "yt_part2": "U_ADe7UBohc",
    "yt_part3": "ehL7uaiZp9A"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "How $65\u202fBillion Madoff Fraud Fell Apart \u2013 Victims' Long Road to Recovery",
+   "pillar": "Scams Exposed",
+   "source_title": "Bernie Madoff",
+   "factcheck": {
+    "short": {
+     "verdict": "fixed",
+     "fixes": 1,
+     "removed": 0,
+     "method": "source-grounded"
+    }
+   },
+   "yt_short": "pb5pWx9X_Dw"
   }
  ]
 }
