@@ -924,6 +924,49 @@
     }
    },
    "yt_short": "pb5pWx9X_Dw"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "The Wall Street Giant Built on 60,000 Ghosts",
+   "pillar": null,
+   "source_title": "Equity Funding Corporation of America",
+   "factcheck": {
+    "long": {
+     "verdict": "fixed",
+     "fixes": 31,
+     "removed": 22,
+     "method": "source-grounded"
+    },
+    "part1": {
+     "verdict": "fixed",
+     "fixes": 2,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part2": {
+     "verdict": "ok",
+     "fixes": 0,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part3": {
+     "verdict": "fixed",
+     "fixes": 3,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part4": {
+     "verdict": "fixed",
+     "fixes": 1,
+     "removed": 0,
+     "method": "source-grounded"
+    }
+   },
+   "yt_long": "ceLTz-xpyDs",
+   "yt_part1": "2uu4kk1UzKE",
+   "yt_part2": "xvIC-t8hLfw",
+   "yt_part3": "ID36qOQxxjA",
+   "yt_part4": "LWj2SXB6lQg"
   }
  ]
 }
