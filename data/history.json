@@ -454,6 +454,42 @@
    "yt_part1": "8k6M9GoOhx4",
    "yt_part2": "WzydWWcvHBM",
    "yt_part3": "J7vOVUOErs4"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "The Rogue Algorithm That Burned $440M in 45 Minutes",
+   "pillar": null,
+   "source_title": "Knight Capital Group",
+   "factcheck": {
+    "long": {
+     "verdict": "fixed",
+     "fixes": 20,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part1": {
+     "verdict": "fixed",
+     "fixes": 2,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part2": {
+     "verdict": "ok",
+     "fixes": 0,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part3": {
+     "verdict": "ok",
+     "fixes": 0,
+     "removed": 0,
+     "method": "source-grounded"
+    }
+   },
+   "yt_long": "uwzFSgCW5Ls",
+   "yt_part1": "2H8tROHCLwI",
+   "yt_part2": "xEjKY3OJBgo",
+   "yt_part3": "0Mq5tJSUThw"
   }
  ],
  "cash_and_court": [
