@@ -1003,6 +1003,42 @@
    "yt_part2": "xvIC-t8hLfw",
    "yt_part3": "ID36qOQxxjA",
    "yt_part4": "LWj2SXB6lQg"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Why a D.C. Judge Sued a Dry Cleaner for $54 Million",
+   "pillar": null,
+   "source_title": "Pearson v. Chung",
+   "factcheck": {
+    "long": {
+     "verdict": "fixed",
+     "fixes": 3,
+     "removed": 1,
+     "method": "source-grounded"
+    },
+    "part1": {
+     "verdict": "ok",
+     "fixes": 0,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part2": {
+     "verdict": "ok",
+     "fixes": 0,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part3": {
+     "verdict": "fixed",
+     "fixes": 1,
+     "removed": 0,
+     "method": "source-grounded"
+    }
+   },
+   "yt_long": "dpQZazjdvTk",
+   "yt_part1": "K3ADa2VZJqU",
+   "yt_part2": "9UaFRxh_0rU",
+   "yt_part3": "cNQyz8BDlKc"
   }
  ]
 }
