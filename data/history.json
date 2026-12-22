@@ -490,6 +490,39 @@
    "yt_part1": "2H8tROHCLwI",
    "yt_part2": "xEjKY3OJBgo",
    "yt_part3": "0Mq5tJSUThw"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "How Carried Interest Lets PE Pay 23% Tax",
+   "pillar": null,
+   "source_title": "Carried interest",
+   "factcheck": {
+    "long": {
+     "verdict": "fixed",
+     "fixes": 14,
+     "removed": 3,
+     "method": "source-grounded"
+    },
+    "part1": {
+     "verdict": "ok",
+     "fixes": 0,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part2": {
+     "verdict": "ok",
+     "fixes": 0,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part3": {
+     "verdict": "fixed",
+     "fixes": 1,
+     "removed": 0,
+     "method": "source-grounded"
+    }
+   },
+   "yt_long": "AbPb4HcGsjw"
   }
  ],
  "cash_and_court": [
