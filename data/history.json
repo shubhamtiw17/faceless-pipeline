@@ -1072,6 +1072,49 @@
    "yt_part1": "K3ADa2VZJqU",
    "yt_part2": "9UaFRxh_0rU",
    "yt_part3": "cNQyz8BDlKc"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "The $9 Billion Lie: The Fall of Elizabeth Holmes",
+   "pillar": null,
+   "source_title": "Theranos",
+   "factcheck": {
+    "long": {
+     "verdict": "fixed",
+     "fixes": 17,
+     "removed": 14,
+     "method": "source-grounded"
+    },
+    "part1": {
+     "verdict": "ok",
+     "fixes": 0,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part2": {
+     "verdict": "fixed",
+     "fixes": 4,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part3": {
+     "verdict": "ok",
+     "fixes": 0,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part4": {
+     "verdict": "ok",
+     "fixes": 0,
+     "removed": 0,
+     "method": "source-grounded"
+    }
+   },
+   "yt_long": "upd4gaJE0Xc",
+   "yt_part1": "-djW72DIuZE",
+   "yt_part2": "0FapdcFQQXQ",
+   "yt_part3": "Wiqm1eyp0VU",
+   "yt_part4": "-Y4qauVrqj4"
   }
  ]
 }
