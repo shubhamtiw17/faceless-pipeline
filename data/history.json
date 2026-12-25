@@ -523,6 +523,49 @@
     }
    },
    "yt_long": "AbPb4HcGsjw"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Volkswagen Dieselgate: The $33B Cheat Revealed",
+   "pillar": null,
+   "source_title": "Volkswagen emissions scandal",
+   "factcheck": {
+    "long": {
+     "verdict": "fixed",
+     "fixes": 33,
+     "removed": 27,
+     "method": "source-grounded"
+    },
+    "part1": {
+     "verdict": "ok",
+     "fixes": 0,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part2": {
+     "verdict": "fixed",
+     "fixes": 3,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part3": {
+     "verdict": "ok",
+     "fixes": 0,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part4": {
+     "verdict": "fixed",
+     "fixes": 2,
+     "removed": 0,
+     "method": "source-grounded"
+    }
+   },
+   "yt_long": "nJHClBMY8hw",
+   "yt_part1": "nb_SeUSKJNQ",
+   "yt_part2": "ouXcbSGl28w",
+   "yt_part3": "GkebvDGdeP8",
+   "yt_part4": "1V_DtaXOszs"
   }
  ],
  "cash_and_court": [
