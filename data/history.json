@@ -566,6 +566,42 @@
    "yt_part2": "ouXcbSGl28w",
    "yt_part3": "GkebvDGdeP8",
    "yt_part4": "1V_DtaXOszs"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "The 1MDB Heist: How $4.5B Vanished",
+   "pillar": null,
+   "source_title": "1MDB scandal",
+   "factcheck": {
+    "long": {
+     "verdict": "fixed",
+     "fixes": 1,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part1": {
+     "verdict": "ok",
+     "fixes": 0,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part2": {
+     "verdict": "fixed",
+     "fixes": 2,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part3": {
+     "verdict": "ok",
+     "fixes": 0,
+     "removed": 0,
+     "method": "source-grounded"
+    }
+   },
+   "yt_long": "dL9wTFp9H98",
+   "yt_part1": "fzJQuW_YfA0",
+   "yt_part2": "4h0R1K4dNaE",
+   "yt_part3": "5OkUtIx90U4"
   }
  ],
  "cash_and_court": [
