@@ -1224,6 +1224,21 @@
     }
    },
    "yt_short": "C3z5z6-0mNs"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "The $1.2B Lawyer Who Faked Court Judges",
+   "pillar": "Scams Exposed (famous scams, Ponzi schemes, fraud rings, how victims got caught)",
+   "source_title": "Scott W. Rothstein",
+   "factcheck": {
+    "short": {
+     "verdict": "fixed",
+     "fixes": 2,
+     "removed": 0,
+     "method": "source-grounded"
+    }
+   },
+   "yt_short": "6oJrE1Yv990"
   }
  ]
 }
