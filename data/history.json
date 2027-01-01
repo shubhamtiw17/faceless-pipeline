@@ -1239,6 +1239,49 @@
     }
    },
    "yt_short": "6oJrE1Yv990"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "State Farm Refused a $50K Payout. It Cost Them $145 Million.",
+   "pillar": null,
+   "source_title": "State Farm Mutual Automobile Insurance Co. v. Campbell",
+   "factcheck": {
+    "long": {
+     "verdict": "fixed",
+     "fixes": 6,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part1": {
+     "verdict": "fixed",
+     "fixes": 3,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part2": {
+     "verdict": "fixed",
+     "fixes": 3,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part3": {
+     "verdict": "fixed",
+     "fixes": 2,
+     "removed": 0,
+     "method": "source-grounded"
+    },
+    "part4": {
+     "verdict": "fixed",
+     "fixes": 3,
+     "removed": 0,
+     "method": "source-grounded"
+    }
+   },
+   "yt_long": "ApaXPXMw7H4",
+   "yt_part1": "YvBLbNHMFtM",
+   "yt_part2": "eu8D4-x6kNk",
+   "yt_part3": "Y8EIXkx3sTM",
+   "yt_part4": "NWojC3lmNiE"
   }
  ]
 }
